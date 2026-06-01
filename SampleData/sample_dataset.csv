@@ -1,0 +1,16 @@
+ID,Nombre,Apellido,Email,Fecha_Nacimiento,Edad,Salario,Ciudad
+1,juan,pérez,juan.perez@gmail.com,15/03/1990,34,25000,guadalajara
+2,MARIA,GONZALEZ,maria.gonzalez@,20/13/1985,39,32000,monterrey
+3,  Carlos ,López,carlos.lopez@empresa.com,1990-07-22,33,28500,  Ciudad de México
+4,Ana,Martínez,ana.martinez@hotmail.com,05/11/1995,28,21000,Puebla
+5,juan,pérez,juan.perez@gmail.com,15/03/1990,34,25000,guadalajara
+6,Roberto,Sánchez,roberto.sanchez@,30/02/2000,24,treinta mil,Monterrey
+7,,García,sin-correo,fecha-invalida,,0,
+8,Lucía,Ramírez,lucia.ramirez@yahoo.com,12/08/1988,35,45000,Guadalajara
+9,Miguel <Ángel>,Torres,miguel{torres}@gmail.com,25/06/1992,31,31000,CDMX
+10,Fernanda,Vásquez,FERNANDA.VASQUEZ@OUTLOOK.COM,  2001-03-14  ,23,19500,Tijuana
+11,Pedro,Morales,pedro.morales@empresa.com,10/10/1975,48,67000,Monterrey
+12,Sofía,Herrera,sofia.herrera@gmail.com,28/02/1998,25,22000,León
+13,juan,pérez,juan.perez@gmail.com,15/03/1990,34,25000,guadalajara
+14,Alejandro,Jiménez,alejandro@,31/04/1983,40,55000,Querétaro
+15,Carmen,Flores,carmen.flores@hotmail.com,07/07/2000,23,abc,Cancún

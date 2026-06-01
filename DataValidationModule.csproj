@@ -1,0 +1,60 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- ============================================================
+         DataValidationModule — Módulo de Validación de Datasets
+         Compatible con: .NET 8 (Windows Forms) 
+         Para .NET Framework 4.7.2+: cambiar TargetFramework abajo
+         ============================================================ -->
+
+    <OutputType>WinExe</OutputType>
+
+    <!-- .NET 8 Windows Forms (recomendado) -->
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <!-- Para .NET Framework 4.7.2, reemplazar la línea de arriba por:
+         <TargetFramework>net472</TargetFramework>  -->
+
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <AssemblyName>DataValidationModule</AssemblyName>
+    <RootNamespace>DataValidationModule</RootNamespace>
+    <ApplicationIcon></ApplicationIcon>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+    <Optimize>true</Optimize>
+
+    <!-- Metadatos del ensamblado -->
+    <Authors>Módulo de Validación de Datasets</Authors>
+    <Description>Herramienta para analizar, validar y corregir calidad de datasets (CSV, JSON, XML, Excel)</Description>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+
+  <!-- ================================================================
+       Paquetes NuGet opcionales
+       Descomente NPOI si necesita importar archivos Excel sin Office:
+         dotnet add package NPOI
+       ================================================================ -->
+  <!--
+  <ItemGroup>
+    <PackageReference Include="NPOI" Version="2.7.1" />
+  </ItemGroup>
+  -->
+
+  <!-- Compilar todos los .cs de las subcarpetas -->
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="DatasetImporter.cs" />
+    <Compile Include="ReportExporter.cs" />
+    <Compile Include="Models\ValidationResult.cs" />
+    <Compile Include="Validators\DataValidator.cs" />
+    <Compile Include="Cleaners\DataCleaner.cs" />
+    <Compile Include="UI\FrmDataValidation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\FrmDataValidation.Designer.cs">
+      <DependentUpon>FrmDataValidation.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+</Project>
